@@ -4,6 +4,7 @@
 
 - [[프로젝트 개요|Project-Overview]]
 - [[개발 환경 셋팅|Setup-Guide]]
+- [[깃 협업 전략|Git-Collaborative-Strategy]]
 - [[코딩 컨벤션|Convention]]
 
 ### 🏗 Architecture

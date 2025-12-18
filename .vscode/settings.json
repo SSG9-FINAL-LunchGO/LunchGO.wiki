@@ -1,0 +1,9 @@
+{
+  // 이 프로젝트에서만 저장 시 자동 포맷팅 끄기
+  "editor.formatOnSave": false
+
+  // (선택) 혹은 마크다운 파일만 콕 집어서 끄고 싶다면 아래 주석을 풀고 사용하세요
+  // "[markdown]": {
+  //   "editor.formatOnSave": false
+  // }
+}
