@@ -1,19 +1,26 @@
-# 📖 목차
+# 🥗 LunchGO Wiki
 
-### 🚀 Onboarding
-- [[프로젝트 세팅 가이드|Setup-Guide]]
-- [[기술 스택 및 아키텍처|Architecture]]
-- [[Git 컨벤션|Git-Convention]]
+### 👋 Onboarding
 
-### ⚡ Backend (Spring Boot)
-- [[API 명세서|API-Docs]]
-- [[동시성 제어 정책|Concurrency-Policy]] 👈 지금 공부한 내용 여기 정리!
-- [[DB 스키마 (ERD)|Database-Schema]]
-- [[에러 코드 정의|Error-Codes]]
+- [[프로젝트 개요|Project-Overview]]
+- [[개발 환경 셋팅|Setup-Guide]]
+- [[코딩 컨벤션|Convention]]
 
-### 🎨 Frontend (Vue.js)
-- [[컴포넌트 구조|Component-Structure]]
-- [[상태 관리 패턴|Store-Pattern]]
+### 🏗 Architecture
 
-### 📝 회의록
-- [[2025년 1분기|Meeting-2025-Q1]]
+- [[시스템 아키텍처|System-Architecture]]
+- [[DB 설계 (ERD)|ERD]]
+
+### ☕ Backend (Spring)
+
+- [[API 설계 원칙|API-Rules]]
+- [[동시성 제어 전략|Concurrency-Control]]
+- [[사업자등록번호 권위확인 API 이용방법|Business-Register-Confirmation]]
+
+### 🎨 Frontend (Vue)
+
+- [[디렉토리 구조|Directory-Structure]]
+
+### 📝 Archives
+
+- [[회의록|Meeting-Logs]]
