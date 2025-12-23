@@ -16,11 +16,12 @@
 
 - [[API 설계 원칙|API-Rules]]
 - [[동시성 제어 전략|Concurrency-Control]]
-- [[사업자등록번호 권위확인 API 이용방법|Business-Register-Confirmation]]
+- [[네이버 클라우드 Object Storage 연동방법|Naver-Cloud-Object-Storage-Manual]]
+
 
 ### 🎨 Frontend (Vue)
 
-- [[디렉토리 구조|Directory-Structure]]
+- [[사업자등록번호 권위확인 API 이용방법|Business-Register-Confirmation]]
 
 ### 📝 Archives
 
