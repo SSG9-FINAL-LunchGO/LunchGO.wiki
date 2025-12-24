@@ -2,7 +2,7 @@
 
 ### 구조도
 
-![image.png](/images/image.png)
+![/images/image.png](/images/image.png)
 
 ### 0. 구글 SMTP 서비스 설정하기
 
@@ -10,7 +10,7 @@
 2. **Gmail에 들어가서 오른쪽 상단 톱니바퀴 클릭**
 3. **빠른 설정 - [모든 설정보기]**
 
-![image.png](/images/image%201.png)
+![/images/image%201.png](/images/image%201.png)
 
 위 설정대로 체크하고 변경사항 저장 (저도 해보는데 IMAP를 사용할 수 있습니다 문구가 안뜨긴 하네요)
 
@@ -18,13 +18,13 @@
 
 1. **구글 계정 들어가기**
 
-![image.png](/images/image%202.png)
+![/images/image%202.png](/images/image%202.png)
 
 1. **계정 들어간 후 위의 검색에서 “앱 비밀번호” 검색하고 들어가기**
 2. **본인인증하기**
 3. **앱 비밀번호 생성하기 → 이후 스프링 부트 SMTP에 사용될 번호이므로 잘 보관**
 
-![image.png](/images/image%203.png)
+![/images/image%203.png](/images/image%203.png)
 
 ### 1. Redis 설정
 
@@ -306,18 +306,18 @@ public class EmailController {
 
 1. 메일로 인증코드 발송
 
-![image.png](/images/image%205.png)
+![/images/image%205.png](/images/image%205.png)
 
-1. 메일함 확인
+2. 메일함 확인
 
-![image.png](/images/image%206.png)
+![/images/image%206.png](/images/image%206.png)
 
 - 이렇게 메일이 전송됨(html 구조는 바꿀 예정)
 
-1. 인증코드 맞는지 검증
+3.  인증코드 맞는지 검증
 
-![image.png](/images/image%207.png)
+![/images/image%207.png](/images/image%207.png)
 
 ### 6. 최종 디자인
 
-![image.png](/images/image%208.png)
+![/images/image%208.png](/images/image%208.png)

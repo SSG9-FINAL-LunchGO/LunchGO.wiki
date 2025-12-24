@@ -12,13 +12,13 @@
 
 [https://coolsms.co.kr/](https://coolsms.co.kr/)
 
-1. **왼쪽 nav 바의 개발/연동 - [API Key 관리] 선택**
+2.  **왼쪽 nav 바의 개발/연동 - [API Key 관리] 선택**
 
-![image.png](image.png)
+![/images/coolsms5.png](/images/coolsms5.png)
 
-1. **API Key 발급받기**
+3.  **API Key 발급받기**
 
-![image.png](image%201.png)
+![/images/coolsms1.png](/images/coolsms1.png)
 
 - 해당 키는 일단 모든 IP 접속 허용해놨으니, 서버 올려서 테스트할 때 잘 작동할 것임
 
@@ -204,12 +204,12 @@ public class SmsController {
 
 1. 인증번호 전송
 
-![image.png](image%202.png)
+![/images/coolsms4.png](/images/coolsms4.png)
 
-1. 인증번호 확인
+2. 인증번호 확인
 
-![image.png](image%203.png)
+![/images/coolsms3.png](/images/coolsms3.png)
 
-1. 인증번호 유효성 확인
+3.  인증번호 유효성 확인
 
-![image.png](image%204.png)
+![/images/coolsms2.png](/images/coolsms2.png)
