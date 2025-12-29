@@ -9,40 +9,30 @@
 ### 🗺️ 전체 아키텍처 구성도
 
 ```mermaid
-[ User (Browser) ]
-      │
-      ├── (1. 정적 웹 요청: HTML, CSS, JS) ────────────────┐
-      │                                                 │
-      │                                                 ▼
-      │                                       [ Object Storage (Bucket) ]
-      │                                       - Vue.js 빌드 파일 호스팅
-      │                                       - 정적 웹사이트 호스팅 기능 활성화
-      │
-      │ (2. API 요청: JSON Data)
-      ▼
-[ NCP(Naver Cloud Platform) VPC (Virtual Private Cloud) ]
-┌────────────────────────────────────────────────────────────────────────┐
-│  Public Subnet (공인 IP 보유)                                            │
-│  ┌──────────────────────────────┐                                      │
-│  │ [ Server 1: Nginx Gateway ]  │ <--- (SSH 접근용 Bastion 역할 겸용)      │
-│  │ - Reverse Proxy              │                                      │
-│  │ - SSL 인증서 (HTTPS) 처리      │                                       │
-│  │ - API 라우팅 (/api -> WAS)    │                                       │
-│  └──────────────┬───────────────┘                                      │
-└─────────────────┼──────────────────────────────────────────────────────┘
-                  │ (사설 IP 통신)
-┌─────────────────▼──────────────────────────────────────────────────────┐
-│  Private Subnet (외부 직접 접근 불가)                                      │
-│  ┌──────────────────────────────┐       ┌──────────────────────┐       │
-│  │ [ Server 2: Spring Boot ]    │──────▶│ NAT Gateway          │──────▶ (인터넷: 카카오/결제 API)
-│  │ - WAS (Port: 8080)           │       └──────────────────────┘       │
-│  │ - DB/Redis 연결               │                                      │
-│  └──────────────┬───────────────┘                                      │
-│                 │                                                      │
-│          ┌──────┴─────────────────┐                                    │
-│          ▼                        ▼                                    │
-│  [ MySQL 혹은 Cloud DB MySQL ] [ Redis | Cloud DB Redis ]               │
-└────────────────────────────────────────────────────────────────────────┘
+flowchart LR
+  User[User Browser]
+  OS[Object Storage Bucket]
+  Ext[External APIs]
+
+  subgraph VPC[NCP VPC]
+    subgraph PublicSubnet[Public Subnet]
+      Nginx[Nginx Gateway]
+    end
+    subgraph PrivateSubnet[Private Subnet]
+      App[Spring Boot WAS]
+      MySQL[MySQL or Cloud DB MySQL]
+      Redis[Redis or Cloud DB Redis]
+      NAT[NAT Gateway]
+    end
+  end
+
+  User -->|Static assets| OS
+  User -->|API requests| Nginx
+  Nginx -->|Proxy /api| App
+  App --> MySQL
+  App --> Redis
+  App -->|Outbound| NAT
+  NAT --> Ext
 ```
 
 ---

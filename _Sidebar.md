@@ -14,7 +14,7 @@
 
 ### ☕ Backend (Spring)
 
-- [[API 설계 원칙|API-Rules]]
+- [[API 설계 원칙|20-Backend/API-Rules]]
 - [[동시성 제어 전략|Concurrency-Control]]
 - [[네이버 클라우드 Object Storage 연동방법|Naver-Cloud-Object-Storage-Manual]]
 - [[SpringBoot를 이용한 이메일 전송 로직|SpringBoot-Email-Authentication]]
