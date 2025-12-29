@@ -19,9 +19,6 @@
 - [[네이버 클라우드 Object Storage 연동방법|Naver-Cloud-Object-Storage-Manual]]
 - [[SpringBoot를 이용한 이메일 전송 로직|SpringBoot-Email-Authentication]]
 - [[CoolSMS를 이용한 문자 인증번호 전송 로직|CoolSMS-Authentication]]
-- [[결제 API 흐름|payment-api-flow]]
-- [[결제 시퀀스|payment-api-sequence]]
-- [[결제 환불 시퀀스|payment-refund-sequence]]
 
 ### 🤖 Recommendation
 
@@ -42,4 +39,4 @@
 
 ### 📝 Archives
 
-- [[회의록|Meeting-Logs]]
+- [팀 노션](https://www.notion.so/LunchGo-2bc48507a0fd80fe8e79ed66f2478214)

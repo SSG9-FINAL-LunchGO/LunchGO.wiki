@@ -18,7 +18,6 @@ LunchGO는 직장인 회식을 위한 식당 예약 및 추천 플랫폼입니�
 - [[구내식당 추천 플로우|cafeteria-recommend-implementation#-플로우-다이어그램]]
 - [[구내식당 데이터 흐름|cafeteria-recommend-implementation#-데이터-흐름-다이어그램]]
 - [[결제 시퀀스 다이어그램|payment-implementation#-0-전체-시퀀스-다이어그램-한눈에-보기]]
-- [[결제 플로우 다이어그램|payment-implementation#-14-다이어그램]]
 
 ## Recommendation
 
@@ -28,9 +27,6 @@ LunchGO는 직장인 회식을 위한 식당 예약 및 추천 플랫폼입니�
 ## Payment
 
 - [[결제 구현|payment-implementation]]
-- [[결제 API 흐름|payment-api-flow]]
-- [[결제 시퀀스|payment-api-sequence]]
-- [[결제 환불 시퀀스|payment-refund-sequence]]
 
 ## Stats
 
@@ -40,3 +36,7 @@ LunchGO는 직장인 회식을 위한 식당 예약 및 추천 플랫폼입니�
 
 - 최신 문서 업데이트: 2025-12-29
 - 담당: 추천 시스템/결제/통계 (모듈별 문서 참고)
+
+## Archives
+
+- [팀 노션](https://www.notion.so/LunchGo-2bc48507a0fd80fe8e79ed66f2478214)
