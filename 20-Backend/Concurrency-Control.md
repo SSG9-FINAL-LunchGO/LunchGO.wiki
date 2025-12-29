@@ -3,13 +3,13 @@
 **트랜잭션1(임시예약 & 재고차감) -> 커밋 -> (7분 대기) -> 트랜잭션2(결제확인 or 재고복구)**
 
 - 1단계 : 트랜잭션 1. 예약 시도 → 임시 예약 (예약찜) **- "짧고 굵게"**
-  ![concurrent1.png](../images/concurrent1.png)
+  ![concurrent1.png](https://raw.githubusercontent.com/wiki/SSG9-FINAL-LunchGO/LunchGO/images/concurrent1.png)
 
 사용자가 애플리케이션에서 특정 식당, 날짜, 원하는 시간대 (현재는 11:00, 12:00, 13:00, 14:00 고정), 원하는 인원수(최소 4인 ~ 최대12인; ex. 6인 가정, 식당마다 다른 총 예약 가능인원수 ~ ex. 최대 한 시간 슬롯에 20인 가정)를 선택하고, ui의 "예약금 결제하기" 버튼을 누르면,
 
 락이 걸리고, 예약 재고 테이블과, 예약 상태가 업데이트 된 뒤 바로 락이 풀린다. 다음으로 예약자는 다음 페이지에서 7분 시간이 주어진다. 락이 걸리는 잠깐의 시간 동안은 다른 사람은 해당하는 날짜와 시간에 예약 시도를 못하게 막음.
 
-![concurrent2.png](../images/concurrent2.png)
+![concurrent2.png](https://raw.githubusercontent.com/wiki/SSG9-FINAL-LunchGO/LunchGO/images/concurrent2.png)
 
 사용자가 **"예약금 결제하기"** 버튼을 누르는 순간입니다.
 
@@ -31,8 +31,8 @@
 - DB 락은 걸려있지 않습니다. (1단계에서 이미 커밋됨)
 - 하지만 Reservation 테이블에 내 예약이 PENDING 상태로 있고, Inventory는 이미 차감되었으므로 **내 자리는 안전하게 확보**된 상태입니다.
 - 클라이언트(Vue.js)에서는 타이머가 돌고 있습니다.
-  ![concurrent3.png](../images/concurrent3.png)
-  ![concurrent4.png](../images/concurrent4.png)
+  ![concurrent3.png](https://raw.githubusercontent.com/wiki/SSG9-FINAL-LunchGO/LunchGO/images/concurrent3.png)
+  ![concurrent4.png](https://raw.githubusercontent.com/wiki/SSG9-FINAL-LunchGO/LunchGO/images/concurrent4.png)
 - 외부 결제 api 호출 결과 수신
   트랜잭션으로 묶이지는 않지만, 결제 성공 혹은 결제 실패까지 최대 7분이라는 시간 안에 사용자는 결제를 시도할 수 있음. 예를 들어 외부 api 호출에서 에러가 발생하여 결제를 실패하여도 7분이라는 시간 안에 사용자는 결제를 재시도할 수 있음.
 - 3단계: 결제 결과 처리 **(트랜잭션 2)** - "확정 혹은 복구"

@@ -14,11 +14,11 @@
 
 2.  **왼쪽 nav 바의 개발/연동 - [API Key 관리] 선택**
 
-![coolsms5.png](../images/coolsms5.png)
+![coolsms5.png](https://raw.githubusercontent.com/wiki/SSG9-FINAL-LunchGO/LunchGO/images/coolsms5.png)
 
 3.  **API Key 발급받기**
 
-![coolsms1.png](../images/coolsms1.png)
+![coolsms1.png](https://raw.githubusercontent.com/wiki/SSG9-FINAL-LunchGO/LunchGO/images/coolsms1.png)
 
 - 해당 키는 일단 모든 IP 접속 허용해놨으니, 서버 올려서 테스트할 때 잘 작동할 것임
 
@@ -204,12 +204,12 @@ public class SmsController {
 
 1. 인증번호 전송
 
-![coolsms4.png](../images/coolsms4.png)
+![coolsms4.png](https://raw.githubusercontent.com/wiki/SSG9-FINAL-LunchGO/LunchGO/images/coolsms4.png)
 
 2. 인증번호 확인
 
-![coolsms3.png](../images/coolsms3.png)
+![coolsms3.png](https://raw.githubusercontent.com/wiki/SSG9-FINAL-LunchGO/LunchGO/images/coolsms3.png)
 
 3.  인증번호 유효성 확인
 
-![coolsms2.png](../images/coolsms2.png)
+![coolsms2.png](https://raw.githubusercontent.com/wiki/SSG9-FINAL-LunchGO/LunchGO/images/coolsms2.png)

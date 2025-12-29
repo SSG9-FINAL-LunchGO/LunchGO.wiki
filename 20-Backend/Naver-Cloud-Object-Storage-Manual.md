@@ -85,7 +85,7 @@ POST /api/v1/images/upload/{domain}
 
 포스트맨 테스트 결과
 
-![ncloud1.png](../images/ncloud1.png)
+![ncloud1.png](https://raw.githubusercontent.com/wiki/SSG9-FINAL-LunchGO/LunchGO/images/ncloud1.png)
 
 > ✅ 영수증 OCR + 저장
 POST /api/ocr/receipt?reservationId={id}
@@ -93,15 +93,15 @@ POST /api/ocr/receipt?reservationId={id}
 - OCR → object storage에 업로드 → DB 저장 → receiptId 반환
 - DB에는 키만 저장
 
-![ncloud2.png](../images/ncloud2.png)
+![ncloud2.png](https://raw.githubusercontent.com/wiki/SSG9-FINAL-LunchGO/LunchGO/images/ncloud2.png)
 
-![ncloud3.png](../images/ncloud3.png)
+![ncloud3.png](https://raw.githubusercontent.com/wiki/SSG9-FINAL-LunchGO/LunchGO/images/ncloud3.png)
 
 > ✅ 영수증 Presigned URL
 GET /api/v1/images/presign?key=receipts/...&expiresSeconds=300
 > 
 
-![ncloud4.png](../images/ncloud4.png)
+![ncloud4.png](https://raw.githubusercontent.com/wiki/SSG9-FINAL-LunchGO/LunchGO/images/ncloud4.png)
 
 ---
 
