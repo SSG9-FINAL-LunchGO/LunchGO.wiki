@@ -7,12 +7,6 @@ LunchGO는 직장인 회식을 위한 식당 예약 및 추천 플랫폼입니�
 - [[시스템 아키텍처|System-Architecture]]
 - [[DB 설계 (ERD)|ERD]]
 
-## 핵심 흐름
-
-- 구내식당 OCR → 메뉴 확정 → 대체 추천 제공
-- 트렌딩 식당 추천 → 실시간 인기 흐름 제공
-- 결제 요청/완료/웹훅 처리
-
 ## 다이어그램
 
 - [[구내식당 추천 플로우|cafeteria-recommend-implementation#-플로우-다이어그램]]
