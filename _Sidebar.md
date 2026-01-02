@@ -20,6 +20,11 @@
 - [[SpringBoot를 이용한 이메일 전송 로직|SpringBoot-Email-Authentication]]
 - [[CoolSMS를 이용한 문자 인증번호 전송 로직|CoolSMS-Authentication]]
 
+### 📌 Feature Docs
+
+- [[금칙어 처리 구현 방안|forbidden-word-implementation]]
+- [[즐겨찾기 공유 구현|bookmark-share-implementation]]
+
 ### 🤖 Recommendation
 
 - [[트렌딩 추천 구현|trending-recommend-implementation]]

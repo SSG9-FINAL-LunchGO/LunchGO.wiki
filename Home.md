@@ -24,6 +24,11 @@ LunchGO는 직장인 회식을 위한 식당 예약 및 추천 플랫폼입니�
 - [[트렌딩 추천 구현|trending-recommend-implementation]]
 - [[구내식당 대체 추천 구현|cafeteria-recommend-implementation]]
 
+## Feature Docs
+
+- [[금칙어 처리 구현 방안|forbidden-word-implementation]]
+- [[즐겨찾기 공유 구현|bookmark-share-implementation]]
+
 ## Payment
 
 - [[결제 구현|payment-implementation]]
