@@ -53,7 +53,7 @@ LLM의 한계를 Lang Chain을 통해 RAG를 이용하여 극복한다고 볼 �
 
 ---
 
-![image.png](../images/LangChain1.png)
+<img width="1260" height="1068" alt="LangChain1" src="https://github.com/user-attachments/assets/96dee840-5add-4e73-b86f-f4557bb43d6f" />
 
 ### 2-1. Prompts
 
@@ -102,7 +102,7 @@ LLM이 외부 API, DB 등을 활용할 수 있도록 지원
 
 LLM이 출력 결과를 구조화된 형식(JSON, 리스트, 키-값 쌍 등)으로 변환
 
-![image.png](../images/LangChain2.png)
+<img width="701" height="243" alt="LangChain2" src="https://github.com/user-attachments/assets/88b334c7-dfb9-477c-be1b-bdc72249e06e" />
 
 ## 3. Lang Chain 적용 방안
 
