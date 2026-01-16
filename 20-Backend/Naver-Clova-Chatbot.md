@@ -85,7 +85,7 @@
     - 사용자에게 여러 답변 옵션을 제공하여 선택할 수 있음
     - 폼 입력 기능을 통하여 여러 절차의 대화 가능
 
-<img width="648" height="563" alt="chatbot5" src="https://github.com/user-attachments/assets/e1217fba-5eab-4b75-83be-14ba21beb88c" />
+<img width="648" alt="chatbot5" src="https://github.com/user-attachments/assets/e1217fba-5eab-4b75-83be-14ba21beb88c" />
 
 ### 3-3. **컨텍스트 설정**
 
@@ -93,7 +93,7 @@
 
 → 연속성 있게 구동될 수 있도록!
 
-<img width="1231" height="542" alt="chatbot6" src="https://github.com/user-attachments/assets/924d2092-b463-4808-91db-02def49c60e3" />
+<img width="900" alt="chatbot6" src="https://github.com/user-attachments/assets/924d2092-b463-4808-91db-02def49c60e3" />
 
 ### 3-4. **챗봇 빌드**
 
@@ -128,7 +128,7 @@
 
 1. 대화 이름은 `런치고 (이름)`으로 통일하여 밑에 하나의 주제에 대한 질문 등록 및 답변 등록
 
-<img width="1179" height="777" alt="chatbot8" src="https://github.com/user-attachments/assets/db8614d4-ba39-42d1-a150-57d085b853cf" />
+<img width="900" alt="chatbot8" src="https://github.com/user-attachments/assets/db8614d4-ba39-42d1-a150-57d085b853cf" />
 
 - **질문 작성 방법**
     
@@ -145,7 +145,7 @@
         
 - **답변 작성 방법**
     
-    <img width="1524" height="569" alt="chatbot9" src="https://github.com/user-attachments/assets/6b44bb48-0edc-4e5d-8879-c8b9fd08f93d" />
+    <img width="900" alt="chatbot9" src="https://github.com/user-attachments/assets/6b44bb48-0edc-4e5d-8879-c8b9fd08f93d" />
 
     
     먼저 **기본 답변** 등록은 필수!
@@ -180,7 +180,7 @@
 
 - 요청 헤더
 
-<img width="896" height="626" alt="chatbot11" src="https://github.com/user-attachments/assets/a33ca248-41f7-4542-87bd-69c855ebec6f" />
+<img width="896" alt="chatbot11" src="https://github.com/user-attachments/assets/a33ca248-41f7-4542-87bd-69c855ebec6f" />
 
 **Open**
 
@@ -753,4 +753,4 @@ public class ChatbotExceptionHandler {
 
 ### 5-3. flow chart
 
-<img width="762" height="732" alt="chatbot12" src="https://github.com/user-attachments/assets/5556e78a-e730-4001-9c50-4fe1c2629437" />
+<img width="900" alt="chatbot12" src="https://github.com/user-attachments/assets/5556e78a-e730-4001-9c50-4fe1c2629437" />
