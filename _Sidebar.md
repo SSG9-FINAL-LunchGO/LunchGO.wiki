@@ -37,6 +37,7 @@
 
 - [[트렌딩 추천 구현|trending-recommend-implementation]]
 - [[구내식당 대체 추천 구현|cafeteria-recommend-implementation]]
+- [[취향 맞춤 추천 구현 및 최적화|Tag-Mapping-Recommendation-Summary]]
 
 ### 💳 Payment
 
