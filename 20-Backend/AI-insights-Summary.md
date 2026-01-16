@@ -53,7 +53,7 @@ LLM의 한계를 Lang Chain을 통해 RAG를 이용하여 극복한다고 볼 �
 
 ---
 
-<img width="1260" height="900" alt="LangChain1" src="https://github.com/user-attachments/assets/96dee840-5add-4e73-b86f-f4557bb43d6f" />
+<img width="1260" alt="LangChain1" src="https://github.com/user-attachments/assets/96dee840-5add-4e73-b86f-f4557bb43d6f" />
 
 ### 2-1. Prompts
 
