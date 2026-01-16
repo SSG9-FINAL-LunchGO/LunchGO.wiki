@@ -25,6 +25,7 @@
 - [[Redis 기본 개요|Redis-Summary-1]]
 - [[부하 테스트 시 주요 고려사항|Stress-Test-Preview]]
 - [[부하 테스트 수행 내역 기록 - 1|Concurrency-Stress-Test-Report-1]]
+- [[Lang Chain을 이용한 AI Insights|AI-insights-Summary]]
 
 ### 📌 Feature Docs
 
