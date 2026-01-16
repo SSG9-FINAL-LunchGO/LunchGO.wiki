@@ -2,13 +2,11 @@
 
 ## 1. 챗봇 구현 기술
 
----
-
 ### 1-1. **규칙 기반**
 
 사람이 설정한 규칙(if/then)에 응답
 
-![image.png](image.png)
+<img width="464" alt="chatbot1" src="https://github.com/user-attachments/assets/8d32b583-bc59-4d91-bbad-e6afbe5bf161" />
 
 - 안녕하세요라는 단어가 포함되어있으면, 챗봇도 안녕하세요!라고 답함
 - 배고파라는 단어가 들어가있으면 아래의 3가지 메뉴 중 선택하세요!라고 답함
@@ -19,7 +17,7 @@
 
 통계적으로 정답 확률이 높은 답변을 기계가 스스로 계산
 
-![image.png](image%201.png)
+<img width="458" height="90" alt="chatbot2" src="https://github.com/user-attachments/assets/25e52809-b722-4902-b1d2-a94ba5079dae" />
 
 <aside>
 
@@ -35,8 +33,6 @@
 ---
 
 ## 2. 챗봇 설계하기
-
----
 
 챗봇 기술의 핵심 = 자연어 처리 (인간의 언어를 어떻게 컴퓨터가 알아들을 것인가?)
 
@@ -55,8 +51,6 @@
 
 ## 3. 네이버 클로바 챗봇
 
----
-
 서비스 이용 신청 → 챗봇 설계 → 도메인 생성 → 대화 생성 → 빌드 → 테스트 → 연동 → 재학습
 
 ### 3-1. **Domain**
@@ -65,9 +59,9 @@
 
 이 도메인을 통해 챗봇 빌더 화면으로 진입
 
-![image.png](image%202.png)
+<img width="1000" alt="chatbot3" src="https://github.com/user-attachments/assets/19f7a228-52c4-42ee-80c1-5cbfa01c2c47" />
 
-![image.png](image%203.png)
+<img width="1000" alt="chatbot4" src="https://github.com/user-attachments/assets/dcde718c-a2a2-493d-a7a9-a2c6c09f53f8" />
 
 ### 3-2. **대화 관리**
 
@@ -91,7 +85,7 @@
     - 사용자에게 여러 답변 옵션을 제공하여 선택할 수 있음
     - 폼 입력 기능을 통하여 여러 절차의 대화 가능
 
-![image.png](image%204.png)
+<img width="648" height="563" alt="chatbot5" src="https://github.com/user-attachments/assets/e1217fba-5eab-4b75-83be-14ba21beb88c" />
 
 ### 3-3. **컨텍스트 설정**
 
@@ -99,7 +93,7 @@
 
 → 연속성 있게 구동될 수 있도록!
 
-![image.png](image%205.png)
+<img width="1231" height="542" alt="chatbot6" src="https://github.com/user-attachments/assets/924d2092-b463-4808-91db-02def49c60e3" />
 
 ### 3-4. **챗봇 빌드**
 
@@ -123,11 +117,9 @@
 
 ## 4. 네이버 클로바 챗봇 질문 등록하기
 
----
-
 1. 로그인 후 콘솔에서 services - CLOVA CHATBOT 들어가기
 
-![image.png](image%206.png)
+<img width="1200" alt="chatbot7" src="https://github.com/user-attachments/assets/21ebdf46-39df-40d2-8ec3-cabbda56c55a" />
 
 1. 해당 LunchGo helper 도메인 선택 후 **빌더 실행하기** 누르기
     - 도메인의 경우, 완성된 후 마지막 빌드할 때 Standard로 바꿀 예정, 현재는 trial임
@@ -136,7 +128,7 @@
 
 1. 대화 이름은 `런치고 (이름)`으로 통일하여 밑에 하나의 주제에 대한 질문 등록 및 답변 등록
 
-![image.png](image%207.png)
+<img width="1179" height="777" alt="chatbot8" src="https://github.com/user-attachments/assets/db8614d4-ba39-42d1-a150-57d085b853cf" />
 
 - **질문 작성 방법**
     
@@ -153,7 +145,8 @@
         
 - **답변 작성 방법**
     
-    ![image.png](image%208.png)
+    <img width="1524" height="569" alt="chatbot9" src="https://github.com/user-attachments/assets/6b44bb48-0edc-4e5d-8879-c8b9fd08f93d" />
+
     
     먼저 **기본 답변** 등록은 필수!
     
@@ -165,8 +158,6 @@
     
 
 ## 5. 챗봇과 API Gateway 연동
-
----
 
 ### 5-1. API Gateway 이용 신청
 
@@ -181,7 +172,7 @@
 
 **자동 연동 신청으로 바로 InvokeURL 받기**
 
-![image.png](image%209.png)
+<img width="1500" alt="chatbot10" src="https://github.com/user-attachments/assets/9d6e8819-21d8-4a0e-9127-5f28ca67de01" />
 
 → InvokeURL을 호출하면 SecretKey가 발급됨
 
@@ -189,7 +180,7 @@
 
 - 요청 헤더
 
-![image.png](image%2010.png)
+<img width="896" height="626" alt="chatbot11" src="https://github.com/user-attachments/assets/a33ca248-41f7-4542-87bd-69c855ebec6f" />
 
 **Open**
 
@@ -762,4 +753,4 @@ public class ChatbotExceptionHandler {
 
 ### 5-3. flow chart
 
-![image.png](image%2011.png)
+<img width="762" height="732" alt="chatbot12" src="https://github.com/user-attachments/assets/5556e78a-e730-4001-9c50-4fe1c2629437" />
