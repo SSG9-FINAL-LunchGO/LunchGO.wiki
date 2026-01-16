@@ -340,13 +340,13 @@ finalScore = likeScore - 0.4 * dislikePenalty
 
 ### **3-1. 기존 쿼리문을 이용한 테스트 결과**
 
-![image.png](image.png)
+<img width="723" alt="tag1" src="https://github.com/user-attachments/assets/3aca5533-9e00-4fc4-8bf8-bb0fceb08874" />
 
 초당 요청된 SQL 쿼리수가 평소엔 2-4이다가, 테스트 시간인 2시 9분 근처에서 거의 10까지 도달
 
 → 기존의 api 요청은 **평균적으로 6-7번의 쿼리**를 처리하고 있음을 알 수 있음
 
-![image.png](image%201.png)
+<img width="747" alt="tag2" src="https://github.com/user-attachments/assets/63efdf4f-b967-47a7-af25-9b38a6aaa4a7" />
 
 api 요청 시간인 2시 9분 근처에서, select Range가 커지지만 select Scan 역시 커짐
 
@@ -354,16 +354,16 @@ api 요청 시간인 2시 9분 근처에서, select Range가 커지지만 select
 
 ### 3-2. 수정 후 쿼리문을 이용한 테스트 결과
 
-![image.png](image%202.png)
+<img width="506" alt="tag3" src="https://github.com/user-attachments/assets/1fc3e29e-ba6e-4af8-8673-ff038f38e54f" />
 
 ⇒ 응답 결과는 1에 가까운 정수 값으로 잘 보이는 것을 확인할 수 있었음
 
-![image.png](c36a18fd-1093-4125-8577-b18df5d3be11.png)
+<img width="745" alt="tag4" src="https://github.com/user-attachments/assets/c441ecfb-831d-419b-bf8e-394d6c00235b" />
 
 테스트 시간인 3시 5분을 기준으로, 이전의 쿼리수가 **7**까지 낮아짐
 
 → 평균 쿼리수가 **4-5번**으로 낮아짐을 확인할 수 있음
 
-![image.png](image%203.png)
+<img width="732" alt="tag5" src="https://github.com/user-attachments/assets/50272d96-dacd-4a7c-9735-c25782651ff0" />
 
 select 범위는 index를 tag_maps라는 테이블에만 수정했으므로 크게 변화는 없지만, 더욱 row 수가 많아지면 큰 변화가 생길 것으로 보임
