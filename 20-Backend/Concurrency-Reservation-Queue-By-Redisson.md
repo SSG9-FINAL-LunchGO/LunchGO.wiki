@@ -80,6 +80,7 @@
 ### 구현 코드
 
 - frontend/src/composables/useReservationQueue.js에서 구현
+- [관련 PR 링크](https://github.com/SSG9-FINAL-LunchGO/LunchGO/pull/454)
 
 <details>
   <summary>전체 구현 코드</summary>
