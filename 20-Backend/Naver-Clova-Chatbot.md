@@ -648,11 +648,11 @@ public class NcpChatbotService {
     
     챗봇에 대화 시작을 이벤트를 보내는 메소드
     
-    1. **resolveUserId**
+    2. **resolveUserId**
     
     유저 ID가 없을 때 대체 ID 생성하여 항상 유효한 userId가 되게 함
     
-    1. **executeRequest**
+    3. **executeRequest**
     
     실제로 **APIGW**에 **`HTTP POST`** 요청을 보내는 핵심 메소드
     
@@ -667,11 +667,11 @@ public class NcpChatbotService {
         - `restTemplate.exchange(apiUrl, POST, entity, String.class)`로 호출
         - 응답 body 반환 (null이면 "")
     
-    1. **buildRequestBody**
+    4.  **buildRequestBody**
     
     NCP 챗봇이 요구하는 형태의 요청 JSON payload를 생성하고 문자열 반환
     
-    1. **makeSignature**
+    5.  **makeSignature**
     
     요청 body(message)에 대해 서명 문자열 생성→ NCP 챗봇 APIGW는 요청 위변조 방지/인증을 위해 `X-NCP-CHATBOT_SIGNATURE` 헤더에 이 서명을 요구
     

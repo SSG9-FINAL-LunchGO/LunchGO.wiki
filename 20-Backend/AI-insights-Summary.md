@@ -208,7 +208,7 @@ public List<BusinessReservationItemResponse> getList(Long restaurantId) {
     }
 ```
 
-1. 최근 7일 예약 및 재무 통계 데이터 수집
+2.  최근 7일 예약 및 재무 통계 데이터 수집
 - **`DailyRestaurantStats`**
 
 ```java
@@ -317,7 +317,7 @@ public interface DailyRestaurantStatsRepository extends JpaRepository<DailyResta
 
 ```
 
-1. AI 요약 요청 (Gemini) 및 해당 응답 PDF 본문으로 변환
+3.  AI 요약 요청 (Gemini) 및 해당 응답 PDF 본문으로 변환
 - **`RestaurantStatsService`**
 
 ```java
