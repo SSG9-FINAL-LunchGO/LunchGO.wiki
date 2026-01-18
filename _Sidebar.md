@@ -19,6 +19,7 @@
 - [[동시성 제어 - 잔여석 처리|Concurrency-Reservation-Seat-Calculation]]
 - [[동시성 제어 - 중복 예약 방지|Concurrency-Reservation-Idempotence]]
 - [[동시성 제어 - 예약 대기열|Concurrency-Reservation-Queue-By-Redisson]]
+- [[동시성 제어 - 예약 생성 기능 개선|Concurrency-Reservation-Improvement]]
 - [[DB 인덱스 락|DB-Index-And-Pessimistic-Lock]]
 - [[네이버 클라우드 Object Storage 연동방법|Naver-Cloud-Object-Storage-Manual]]
 - [[SpringBoot를 이용한 이메일 전송 로직|SpringBoot-Email-Authentication]]
