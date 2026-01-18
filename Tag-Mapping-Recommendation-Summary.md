@@ -49,7 +49,7 @@
     );
 ```
 
-### 1-2. 기존 Query의 개선할 점
+### 1-2. 읽기 성능(추천, 조회, 응답) 측면에서의 문제점
 
 1. **DISTINCT COUNT 최소화**
 - 현재 `COUNT(DISTINCT rtm.tag_id)` / `COUNT(DISTINCT lt.tag_id)` / `COUNT(DISTINCT dt.tag_id)`가 반복됨
@@ -67,11 +67,16 @@ MySQL에서는 CTE가 “임시 테이블화”되면서 느려질 수 있음
 4.  **CROSS JOIN 최소화**
 - `liked_count/disliked_count`를 CROSS JOIN 하고 있는데,
 상수처럼 쓰이는 값이라 변수(파라미터)로 미리 계산해두면 더 좋음
-→ 서비스에서 liked/disliked count를 먼저 구해서 쿼리에 전달하면 계산 줄어듦
+
+→ MYSQL에서는 작은 값이라도 CROSS JOIN이 비용이 될 수 있고, 추천 호출이 잦으면 누적될 수 있음. 이는 동시 접속자가 많은 실시간 서비스에서 체감 가능함.
+
+### 1-3. 쓰기 성능(데이터 갱신/적재 비용) 측면에서의 고려사항
+1. **index 추가**는 조회 성능을 올리지만, `insert/update/delete` 비용 증가
+- 현재 해당 추천 알고리즘에 여러 테이블이 사용되지만, 빈번한 insert, update, delete가 일어나는 테이블은 `speciality_mappings` 하나이기 때문에 index 추가는 읽기 성능 우선에 비해 감수할 필요가 있음
 
 ## 2. 최적화 진행
 
-### 2-1. index 설정
+### 2-1. index 설정 (읽기 성능 개선, 쓰기 비용 증가)
 
 ```sql
 show index from tag_maps;
@@ -80,7 +85,7 @@ CREATE INDEX idx_tag_maps_specialty_weight ON tag_maps (specialty_id, weight);
 CREATE INDEX idx_tag_maps_tag_id ON tag_maps (tag_id);
 ```
 
-### 2-2. DISTINCT COUNT 최소화
+### 2-2. DISTINCT COUNT 최소화 (읽기 성능 개선)
 
 **과정**
 
@@ -137,7 +142,7 @@ CREATE INDEX idx_tag_maps_tag_id ON tag_maps (tag_id);
 
 → `restaurant_tag_agg`에서 COUNT와 매칭수를 미리 집계해서 메인 쿼리에서 DISTINCT를 거의 없앨 수 있음
 
-### 2-3. 조건 필터 위치 수정
+### 2-3. 조건 필터 위치 수정 (읽기 성능 개선)
 
 **과정**
 
@@ -215,7 +220,7 @@ CREATE INDEX idx_tag_maps_tag_id ON tag_maps (tag_id);
   ORDER BY finalScore DESC;
 ```
 
-### 2-4. Cross Join 최소화
+### 2-4. Cross Join 최소화 (읽기 성능 + DB 부하 감소)
 
 **필요성**
 
@@ -310,7 +315,7 @@ WITH user_specialities AS (
   LIMIT 50;
 ```
 
-### 2-5.  필터링 후 추천 순위 변화 둔감 문제 해결
+### 2-5.  필터링 후 추천 순위 변화 둔감 문제 해결 (읽기 결과 품질/민감도 개선)
 
 **기존 스코어링 방식**
 
@@ -367,3 +372,8 @@ api 요청 시간인 2시 9분 근처에서, select Range가 커지지만 select
 <img width="732" alt="tag5" src="https://github.com/user-attachments/assets/50272d96-dacd-4a7c-9735-c25782651ff0" />
 
 select 범위는 index를 tag_maps라는 테이블에만 수정했으므로 크게 변화는 없지만, 더욱 row 수가 많아지면 큰 변화가 생길 것으로 보임
+
+## 4. 결론
+
+수정한 태그 매핑 추천 알고리즘은 **읽기 성능 강화** 중심으로 최적화를 진행함.
+- 추천 조회가 훨씬 더 많고, 쓰기는 추천 조회에 비해 상대적으로 비중이 작기 때문에 읽기 최적화가 더 큰 효과가 있다고 판단
