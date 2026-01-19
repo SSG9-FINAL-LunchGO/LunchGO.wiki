@@ -267,15 +267,33 @@ Response:
 
 `POST /api/reservations/{reservationId}/payments/expire`
 
-### 6-6. 예약 확인 정보
+### 6-6. 예약 확인 상태 (폴링 전용)
+
+`GET /api/reservations/{reservationId}/confirmation/status`
+
+```json
+{
+  "paid": true,
+  "paidAt": "2026. 01. 10. 21:36"
+}
+```
+
+### 6-7. 예약 확인 정보
 
 `GET /api/reservations/{reservationId}/confirmation`
 
-### 6-7. 예약 요약 정보
+### 6-8. 예약 요약 정보
 
 `GET /api/reservations/{reservationId}/summary`
 
-### 6-8. PortOne 웹훅 수신
+```json
+{
+  "paymentDeadlineAt": "2026-01-11T01:23:37",
+  "holdExpiresAt": "2026-01-11T01:23:37"
+}
+```
+
+### 6-9. PortOne 웹훅 수신
 
 `POST /api/payments/portone/webhook`
 
@@ -338,6 +356,13 @@ public void markPaymentRequested(String merchantUid) {
 ```
 
 ## 7. PortOne 연동 방식
+
+## 최근 업데이트 (결제 대기/실패 처리 개선)
+- 폴링 전용 `GET /api/reservations/{reservationId}/confirmation/status` 추가
+- `/summary`에 `paymentDeadlineAt`, `holdExpiresAt` 반환 (결제 남은 시간 표시용)
+- 결제 실패/취소 리다이렉트 시 confirmation에서 결제 페이지로 되돌림
+- 결제 페이지에 남은 시간 카운트다운 표시 및 만료 시 결제 버튼 비활성화
+- 서버 스케줄러로 결제 만료 처리 (기본 10초 주기)
 
 - 프론트: `@portone/browser-sdk/v2`
 - 사용 파라미터: `storeId`, `channelKey`, `paymentId`, `orderName`, `totalAmount`, `currency`, `payMethod`
@@ -729,6 +754,7 @@ BASE_URL=https://milagro-unhistoried-olinda.ngrok-free.dev \
 
 1) 로컬 서버 실행 (백엔드/프론트)  
 2) ngrok 실행 후 외부 URL 확보  
+   - 예: `ngrok http 8080`  
 3) 포트원 콘솔에 웹훅 URL 등록  
 4) 예약 생성 → `reservationId` 확보  
 5) 결제 요청 생성 API 호출 → `merchantUid` 확보  
@@ -824,26 +850,3 @@ sequenceDiagram
   F->>B: /api/reservations/{id}/confirmation
   B-->>F: 예약 상세
 ```
-## 역할 및 실제 결제 흐름
-
-### 1. 역할의 차이
-- PortOne (포트원): "기술 배달부"
-역할: 쇼핑몰(프론트엔드)과 PG사 사이에서 결제 데이터를 연결해 주는 기술 솔루션입니다.
-개발자가 PG사별로 복잡한 코드를 다 짤 필요 없이, 포트원 SDK 하나만 쓰면 되도록 도와주는 역할을 합니다.
-돈을 직접 가지고 있거나 정산해주지 않습니다.
-- PG사 (나이스, 이니시스, 토스페이먼츠): "돈 관리자"
-역할: 카드사와 가맹점 사이에서 실제 승인, 매입, 정산을 담당합니다.
-고객이 결제한 돈을 카드사로부터 받아서, 수수료를 떼고 정해진 날짜(정산 주기)에 가맹점 계좌로 입금해 줍니다.
-
-### 2. 돈의 흐름 (Money Flow)
-문서의 시퀀스 다이어그램은 데이터의 흐름이지만, 돈의 흐름은 아래와 같습니다.
-
-1. **고객(User)**이 카드로 결제
-2. 카드사가 PG사에게 대금 지급
-3. PG사가 수수료를 제외하고 가맹점(식당/쇼핑몰) 계좌로 입금
-
-### 3.  참고: 정산 주기
-PG사와의 계약 내용에 따라 돈이 들어오는 시점(정산 주기)이 다릅니다.
-(보통 D+2, D+3 영업일 등의 용어를 사용합니다.)
-예시: 오늘(월요일) 결제가 일어났다면, PG사에서 수요일이나 목요일쯤 사장님 계좌로 돈을 보내줍니다.
-포트원 관리자 콘솔에서는 "결제가 성공했다/실패했다"는 결과만 볼 수 있고, 실제 돈이 언제 들어오는지는 PG사 상점 관리자 페이지에서 확인해야 합니다.
