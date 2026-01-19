@@ -7,7 +7,7 @@
 - [[깃 협업 전략|Git-Collaborative-Strategy]]
 - [[코딩 컨벤션|Convention]]
 
-### 🏗 Architecture
+### 🏗 System
 
 - [[시스템 아키텍처|System-Architecture]]
 - [[Scouter APM 설치 및 현황|apm-scouter-setup]]
@@ -19,16 +19,12 @@
 - [[서버 장애 알림 옵션 정리|server-incident-alerting-options]]
 - [[서버 로그 정책 및 구현|server-logging-policy-implementation]]
 - [[LunchGO 성능 최적화 정리|lunchgo-performance-optimization-summary]]
+- [[Nginx 설정 개선|nginx-conf-improvement]]
 - [[DB 설계 (ERD)|ERD]]
 
 ### ☕ Backend (Spring)
 
 - [[API 설계 원칙|API-Rules]]
-- [[동시성 제어 전략|Concurrency-Control]]
-- [[동시성 제어 - 잔여석 처리|Concurrency-Reservation-Seat-Calculation]]
-- [[동시성 제어 - 중복 예약 방지|Concurrency-Reservation-Idempotence]]
-- [[동시성 제어 - 예약 대기열 구현|Concurrency-Reservation-Queue-By-Redisson]]
-- [[동시성 제어 - 예약 생성 기능 개선|Concurrency-Reservation-Improvement]]
 - [[DB 인덱스 락|DB-Index-And-Pessimistic-Lock]]
 - [[로그인 대기열 구현 정리|login-queue-implementation]]
 - [[SpringBoot를 이용한 이메일 전송 로직|SpringBoot-Email-Authentication]]
@@ -41,13 +37,14 @@
 - [[즐겨찾기 연동 구현 문서|bookmark-linkage-implementation]]
 - [[일별 통계 비동기 집계|daily-stats-async-aggregation]]
 
-### 📝 리뷰
+### 🧵 동시성 제어
 
-- [[리뷰 블라인드 처리 구현|review-blind-implementation]]
-- [[리뷰 조회 쿼리 최적화|review-query-optimization]]
-- [[리뷰 CRUD Troubleshooting|review-crud-trooleshooting]]
-- [[리뷰 태그 스타일 적용 파일 목록|review-tag-style-usage]]
-- [[리뷰 비즈니스 쿼리 최적화|review-business-query-optimization]]
+- [[동시성 제어 전략|Concurrency-Control]]
+- [[동시성 제어 - 잔여석 처리|Concurrency-Reservation-Seat-Calculation]]
+- [[동시성 제어 - 중복 예약 방지|Concurrency-Reservation-Idempotence]]
+- [[동시성 제어 - 예약 대기열 구현|Concurrency-Reservation-Queue-By-Redisson]]
+- [[동시성 제어 - 예약 생성 기능 개선|Concurrency-Reservation-Improvement]]
+
 
 ### 📈 부하 테스트
 
@@ -69,22 +66,33 @@
 - [[사업자 AI 인사이트 개선 설계|owner-ai-insights-improvement]]
 - [[사업자 AI 인사이트 프롬프트 개선 계획|owner-ai-insights-prompt-improvement]]
 
-### 🤖 Recommendation
+### 🤖 추천
 
 - [[트렌딩 추천 구현|trending-recommend-implementation]]
 - [[구내식당 대체 추천 구현|cafeteria-recommend-implementation]]
 - [[구내식당 대체 추천 트러블슈팅 기록|cafeteria-recommend-troubleshooting]]
 - [[취향 맞춤 추천 구현 및 최적화|Tag-Mapping-Recommendation-Summary]]
 
-### 💳 Payment
+### 💳 결제
 - [[결제 구현|payment-implementation]]
 - [[결제 리다이렉션 트러블슈팅|payment-redirection-troobleshooting]]
 - [[결제 트러블슈팅 (PortOne 배포)|payment-troobleshooting]]
 - [[예약/결제 데드락 트러블슈팅|deadlock-reservation-payment-troobleshooting]]
 
+### 📝 리뷰
+
+- [[리뷰 블라인드 처리 구현|review-blind-implementation]]
+- [[리뷰 조회 쿼리 최적화|review-query-optimization]]
+- [[리뷰 CRUD Troubleshooting|review-crud-trooleshooting]]
+- [[리뷰 태그 스타일 적용 파일 목록|review-tag-style-usage]]
+- [[리뷰 비즈니스 쿼리 최적화|review-business-query-optimization]]
+
+
 ### 🎨 Frontend (Vue)
 
 - [[사업자등록번호 권위확인 API 이용방법|Business-Register-Confirmation]]
+- [[홈 지도 트러블슈팅 기록|home-map-troubleshooting]]
+- [[Kakao Map API 사용 정리|kakao-map-api]]
 
 ### 📝 Archives
 
