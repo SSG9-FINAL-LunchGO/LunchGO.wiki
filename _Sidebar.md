@@ -2,33 +2,33 @@
 
 ### 👋 Onboarding
 
-- [[프로젝트 개요|00-Onboarding/Project-Overview]]
+- [[프로젝트 개요|Project-Overview]]
 - [[개발 환경 셋팅|Setup-Guide]]
-- [[깃 협업 전략|00-Onboarding/Git-Collaborative-Strategy]]
+- [[깃 협업 전략|Git-Collaborative-Strategy]]
 - [[코딩 컨벤션|Convention]]
 
 ### 🏗 Architecture
 
-- [[시스템 아키텍처|10-Architecture/System-Architecture]]
-- [[DB 설계 (ERD)|20-Backend/ERD]]
+- [[시스템 아키텍처|System-Architecture]]
+- [[DB 설계 (ERD)|ERD]]
 
 ### ☕ Backend (Spring)
 
-- [[API 설계 원칙|20-Backend/API-Rules]]
-- [[동시성 제어 전략|20-Backend/Concurrency-Control]]
-- [[동시성 제어 - 잔여석 처리|20-Backend/Concurrency-Reservation-Seat-Calculation]]
-- [[동시성 제어 - 중복 예약 방지|20-Backend/Concurrency-Reservation-Idempotence]]
-- [[동시성 제어 - 예약 대기열 구현|20-Backend/Concurrency-Reservation-Queue-By-Redisson]]
-- [[동시성 제어 - 예약 생성 기능 개선|20-Backend/Concurrency-Reservation-Improvement]]
-- [[DB 인덱스 락|20-Backend/DB-Index-And-Pessimistic-Lock]]
-- [[네이버 클라우드 Object Storage 연동방법|20-Backend/Naver-Cloud-Object-Storage-Manual]]
-- [[SpringBoot를 이용한 이메일 전송 로직|20-Backend/SpringBoot-Email-Authentication]]
-- [[CoolSMS를 이용한 문자 인증번호 전송 로직|20-Backend/CoolSMS-Authentication]]
-- [[Redis 기본 개요|20-Backend/Redis-Summary-1]]
-- [[부하 테스트 시 주요 고려사항|20-Backend/Stress-Test-Preview]]
-- [[부하 테스트 수행 내역 기록 - 1|20-Backend/Concurrency-Stress-Test-Report-1]]
-- [[Lang Chain을 이용한 AI Insights|20-Backend/AI-insights-Summary]]
-- [[Naver Clova Chatbot을 이용한 고객센터 CS|20-Backend/Naver-Clova-Chatbot]]
+- [[API 설계 원칙|API-Rules]]
+- [[동시성 제어 전략|Concurrency-Control]]
+- [[동시성 제어 - 잔여석 처리|Concurrency-Reservation-Seat-Calculation]]
+- [[동시성 제어 - 중복 예약 방지|Concurrency-Reservation-Idempotence]]
+- [[동시성 제어 - 예약 대기열 구현|Concurrency-Reservation-Queue-By-Redisson]]
+- [[동시성 제어 - 예약 생성 기능 개선|Concurrency-Reservation-Improvement]]
+- [[DB 인덱스 락|DB-Index-And-Pessimistic-Lock]]
+- [[네이버 클라우드 Object Storage 연동방법|Naver-Cloud-Object-Storage-Manual]]
+- [[SpringBoot를 이용한 이메일 전송 로직|SpringBoot-Email-Authentication]]
+- [[CoolSMS를 이용한 문자 인증번호 전송 로직|CoolSMS-Authentication]]
+- [[Redis 기본 개요|Redis-Summary-1]]
+- [[부하 테스트 시 주요 고려사항|Stress-Test-Preview]]
+- [[부하 테스트 수행 내역 기록 - 1|Concurrency-Stress-Test-Report-1]]
+- [[Lang Chain을 이용한 AI Insights|AI-insights-Summary]]
+- [[Naver Clova Chatbot을 이용한 고객센터 CS|Naver-Clova-Chatbot]]
 
 ### 📌 Feature Docs
 
@@ -51,7 +51,7 @@
 
 ### 🎨 Frontend (Vue)
 
-- [[사업자등록번호 권위확인 API 이용방법|30-Frontend/Business-Register-Confirmation]]
+- [[사업자등록번호 권위확인 API 이용방법|Business-Register-Confirmation]]
 
 ### 📝 Archives
 
