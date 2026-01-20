@@ -955,7 +955,7 @@ root@ssg-team1-bastion-host:~#
 
 * ReservationFacade 클래스의 `@Transactional` 어노테이션 삭제 및 
 * 선주문/선결제 주문 금액 계산 및 주문 정보 일괄 등록 쿼리 개선 사항이 적용된 시점
-* 테스트 상황의 일관성을 유지하기 위해, 식당을 예약하는 사용자가 예약금 지불 방식을 선택했다고 가정하고 테스트 진행
+* 그러나, 테스트의 일관성을 유지하기 위해, 테스트를 진행할 때는 사용자가 선주문/선결제가 아닌 예약금 지불 방식을 선택했다고 가정하고 테스트 진행
 
 ```bash
 running (2m20.7s), 2000/2000 VUs, 0 complete and 0 interrupted iterations
