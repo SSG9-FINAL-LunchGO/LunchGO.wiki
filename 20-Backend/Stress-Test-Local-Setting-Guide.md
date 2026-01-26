@@ -26,7 +26,8 @@
     
     - powershell 또는 cmd에서 `choco` 입력 시, 아래와 같이 출력되면 정상적으로 설치 완료된 것
     
-    ![StressTestLocal1.png](/images/stress-test-local-1.png)
+    <img width="822" height="127" alt="stress-test-local-1" src="https://github.com/user-attachments/assets/c7cf4604-a8ed-4937-90f2-144ec3635dbe" />
+
     
 3. k6 설치 및 확인
     
@@ -40,7 +41,8 @@
     
     - powershell 또는 cmd에서 `k6` 입력 시 아래와 같이 출력되면 정상적으로 설치 완료된 것
     
-    ![stress-test-local-2.png](/images/stress-test-local-2.png)
+    <img width="779" height="520" alt="stress-test-local-2" src="https://github.com/user-attachments/assets/26f98581-8984-49e9-b22f-276766bec6dc" />
+
 
 cf) Mac에서는 터미널에서 `brew install k6`를 입력하는 것으로 간편하게 수행 가능 
 
@@ -67,7 +69,7 @@ cf) Mac에서는 터미널에서 `brew install k6`를 입력하는 것으로 간
 2. `Run/Debug Configuration`에서 Environment variable의 값으로 `LOGIN_QUEUE_ENABLED=false` 추가
     - 바로 Environment variable 입력창이 보이지 않을 경우, `Modify options` 클릭 후 `Operating System` 의 하위 항목 중 `Environment variable` 클릭
     
-    ![stress-test-local-3.png](/images/stress-test-local-3.png)
+    <img width="780" height="520" alt="stress-test-local-3" src="https://github.com/user-attachments/assets/fe94e881-e180-484e-8550-8c124f835a45" />
     
 
 ### 테스트 입력값 수정
