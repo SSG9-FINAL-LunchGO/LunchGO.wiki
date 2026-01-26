@@ -52,6 +52,7 @@
 - [[부하 테스트 시 주요 고려사항|Stress-Test-Preview]]
 - [[부하 테스트 주요 지표 정리 & 수행 예시|Stress-Test-Preview-Report-Example]]
 - [[동시성 제어 부하 테스트 수행 내역(통합본)|Concurrency-Stress-Test-Report]]
+- [[로컬 부하 테스트 진행 가이드|Stress-Test-Local-Setting-Guide]]
 - [[로그인 부하 테스트 가이드 (Baseline)|login-loadtest-baseline]]
 - [[로그인 전용 k6 부하 테스트|login-loadtest-implementation]]
 - [[로그인 부하 테스트 요약 (발표용)|login-loadtest-summary]]
