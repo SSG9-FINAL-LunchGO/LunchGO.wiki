@@ -1,10 +1,8 @@
-# 로컬 환경에서의 예약 부하 테스트 진행
+# 로컬 부하 테스트 진행 관련 트러블슈팅
 
 ## 테스트용 입력값
 
-### 테스트 입력값 수정
-
-- 백엔드 서버 실행 후, 인텔리제이 터미널에서 아래의 명령어를 실행(Windows 기준으로 작성)
+- 로컬에서 예약 관련 부하테스트 진행 시, 백엔드 서버 실행 후 인텔리제이 터미널에서 아래의 명령어를 실행(Windows 기준으로 작성)
     - 윈도우에서는 git bash가 `/scripts`와 같은 경로를 `C:/Program Files/Git/scripts`로 자동 변환 → `MSYS_NO_PATHCONV=1` 옵션을 사용하여 자동 변환을 방지
     - Mac 사용자일 경우, 아래 명령어에서 `MSYS_NO_PATHCONV=1` 옵션만 삭제하고 실행하면 됨
 
@@ -30,6 +28,7 @@
         -e LOAD_DURATION=30s
     ```
 
+---
 
 ## 로컬 부하 테스트 시나리오
 
@@ -41,6 +40,8 @@
     - 각 사용자는 동일한 예약 요청을 3회씩 전달
         - 최초 1회의 요청만 선착순으로 접수, 이후의 중복된 예약 요청은 차단
     - 위 작업을 30초(`LOAD_DURATION=30s`) 이내에 완수해야 부하 테스트 최종 통과
+
+---
 
 ## 초기 로컬 부하 테스트 수행 결과 및 문제 상황
 
@@ -197,6 +198,8 @@ time="2026-01-26T12:12:56Z" level=error msg="thresholds on metrics 'http_req_fai
         - 이 1건의 실패는 서버가 멱등성을 보장하지 못해서 실패한 것이 아닌, 네트워크 연결 자체가 실패(`i/o timeout`)해서 응답을 아예 받지 못한 것이 원인이 되어 발생
     - 서버 로그에서는 타임아웃 관련 로그가 출력되지 않음
 
+---
+
 ## 문제 원인 분석 및 해결 방안
 
 ### 문제 원인 분석
@@ -241,6 +244,8 @@ time="2026-01-26T12:12:56Z" level=error msg="thresholds on metrics 'http_req_fai
     - DB 커넥션 풀 설정 추가: DB 커넥션 풀 확장 및 커넥션 유지 시간 조정
 - 로컬 부하 테스트 간격 조정
     - 테스트 완료 후 다음 테스트 진행 전 휴지기(최소 2~3분, 최대 7분)를 부여
+
+---
 
 ## 1차 개선 시도: 테스트 코드 수정
 
@@ -387,6 +392,7 @@ time="2026-01-26T12:57:29Z" level=error msg="thresholds on metrics 'http_req_fai
 
 </details>
 
+---
 
 ## 2차 개선 시도: tomcat 및 DB 커넥션 관련 설정 추가
 
@@ -497,6 +503,7 @@ time="2026-01-26T13:40:32Z" level=error msg="thresholds on metrics 'http_req_fai
 
 </details>
 
+---
 
 ## 3차 개선 시도(최종): tomcat 및 DB 커넥션 설정 최적화
 
@@ -762,7 +769,7 @@ time="2026-01-27T03:28:27Z" level=error msg="thresholds on metrics 'http_req_fai
 
 </details>
 
-    
+---
 
 ## 대안: Nginx의 활용
 
